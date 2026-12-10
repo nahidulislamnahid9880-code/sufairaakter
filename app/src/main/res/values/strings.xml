@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Sufaira Akter</string>
+    <string name="assistant_name_bn">সুফাইরা আক্তার</string>
+    <string name="assistant_subtitle_bn">বাংলা ভয়েস ও এজেন্ট এআই সহায়ক</string>
+    <string name="assistant_greeting_bn">আমি সুফাইরা আক্তার। বলুন, আপনাকে কীভাবে সাহায্য করতে পারি?</string>
+    <string name="status_listening_bn">শুনছি… বাংলায় বলুন</string>
+    <string name="status_thinking_bn">ভাবছি ও পরিকল্পনা করছি…</string>
+    <string name="status_speaking_bn">বলছি…</string>
+    <string name="status_confirming_bn">আপনার অনুমতির অপেক্ষায়</string>
+    <string name="status_ready_bn">প্রস্তুত</string>
+    <string name="input_placeholder_bn">এখানে বাংলায় লিখুন বা মাইকে বলুন…</string>
+    <string name="mic_content_desc">ভয়েস কমান্ড শুনুন</string>
+    <string name="stop_listening_bn">শোনা বাতিল</string>
+    <string name="stop_speaking_bn">কথা থামান</string>
+    <string name="settings_title_bn">সেটিংস ও গোপনীয়তা</string>
+    <string name="capabilities_title_bn">সুফাইরা যা করতে পারে</string>
+    <string name="clear_history_bn">ইতিহাস মুছুন</string>
+    <string name="confirm_action_bn">নিশ্চিত করুন</string>
+    <string name="cancel_action_bn">বাতিল করুন</string>
+    <string name="mic_permission_title_bn">মাইক্রোফোন অনুমতি প্রয়োজন</string>
+    <string name="mic_permission_rationale_bn">আপনার বাংলা ভয়েস কমান্ড শুনতে এবং তাৎক্ষণিক উত্তর দিতে সুফাইরা আক্তারের মাইক্রোফোন ব্যবহারের অনুমতি প্রয়োজন। আপনি চাইলে অনুমতি না দিয়েও টাইপ করে কথা বলতে পারবেন।</string>
+    <string name="mic_permission_grant_bn">অনুমতি দিন</string>
+    <string name="backend_not_configured_bn">এআই ব্রেন সংযোগ সেটআপ করুন</string>
+</resources>
